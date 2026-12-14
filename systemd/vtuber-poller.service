@@ -1,0 +1,11 @@
+[Unit]
+Description=VTuber YouTube Live Stream Status Poller
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=www-data
+Group=www-data
+EnvironmentFile=/etc/vtuber-poller.env
+ExecStart=/usr/bin/python3 /srv/vtuber-api/poller.py
