@@ -1,0 +1,11 @@
+[Unit]
+Description=Run VTuber YouTube Live Stream Status Poller every 2 minutes
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=2min
+RandomizedDelaySec=10s
+Persistent=true
+
+[Install]
+WantedBy=timers.target
